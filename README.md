@@ -9,7 +9,6 @@ More about me: [doanadarius.page](https://doanadarius.page)
 - **GT6PP**: a native Windows static recompilation experiment for Gran Turismo 6.
 - **AradLens**: the admin and API side of a location and tour platform.
 - **BreakCount**: a student app with schedules, exams, timetable scanning, widgets, and a break countdown.
-- **Delta Force Robotics**: FIRST team 9001. Their public robot code is on [GitHub](https://github.com/Delta-Force-Robotics).
 
 ## Highlights
 
@@ -32,7 +31,6 @@ More about me: [doanadarius.page](https://doanadarius.page)
 | [CheapMaps](https://github.com/xynnpg/CheapMaps) | Desktop route-planning app built with PyQt and Leaflet. |
 | [DiscordAI](https://github.com/xynnpg/DiscordAI) | Discord bot using OpenRouter, plus a web panel for model and user settings. |
 | [SchoolYear](https://github.com/xynnpg/SchoolYear) | School holiday data for eleven countries, published as browsable JSON. |
-| [projengl](https://github.com/xynnpg/projengl) | Offline eight-slide English presentation site with speaker notes and keyboard navigation. |
 | [SpotifyDownloader](https://github.com/xynnpg/SpotifyDownloader) | Spotify playlist manager and local downloader built around yt-dlp and FFmpeg. Archived. |
 | [JustLearnIt](https://github.com/xynnpg/JustLearnIt) | Flask-based history learning app with interactive lessons and teacher tools. Archived. |
 | [doanadarius](https://github.com/xynnpg/doanadarius) | My portfolio and CV. [Live](https://doanadarius.page) |
