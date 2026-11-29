@@ -6,7 +6,7 @@ I took first place in the AI category at the 2025 NextLab national finals with a
 
 ## Other projects
 
-- [GT6PP](https://github.com/xynnpg/GT6PP) uses static recompilation to bring Gran Turismo 6 to Windows.
+- [GT6PP](https://github.com/xynnpg/GT6PP) is an experimental PC port of Gran Turismo 6. It recompiles the PS3 game code for Windows x64 and uses Direct3D 12 for graphics.
 - [AradLens](https://github.com/xynnpg/AradLens-Backend) is the admin panel for adding places, putting together walking tours, and editing stops on a map.
 - [bluetooth-bridge](https://github.com/xynnpg/bluetooth-bridge) lets me play games on Windows with an Xbox controller paired to my Linux box. It even sends rumble back to the controller.
 - [Pontaj API Fork](https://github.com/xynnpg/Pontaj-API-Fork) is a FastAPI backend for taking student attendance with short-lived QR codes.
