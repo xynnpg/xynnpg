@@ -2,12 +2,11 @@
 
 I'm a high school student in Arad, Romania. I started [BreakCount](https://github.com/xynnpg/BreakCount) because I wanted to know how many days were left until school break. I kept adding things I needed, like a timetable and exam reminders. It's [on Google Play](https://play.google.com/store/apps/details?id=com.breakcount.app) now, with school calendars for 34 countries.
 
-I've also been working on [GT6PP](https://github.com/xynnpg/GT6PP), an experiment to get Gran Turismo 6 running natively on Windows. So far it boots and loads the menu scripts. Getting the intro to show up is next.
-
 I took first place in the AI category at the 2025 NextLab national finals with a JetBot.
 
 ## Other projects
 
+- [GT6PP](https://github.com/xynnpg/GT6PP) uses static recompilation to bring Gran Turismo 6 to Windows.
 - [AradLens](https://github.com/xynnpg/AradLens-Backend) is the admin panel for adding places, putting together walking tours, and editing stops on a map.
 - [bluetooth-bridge](https://github.com/xynnpg/bluetooth-bridge) lets me play games on Windows with an Xbox controller paired to my Linux box. It even sends rumble back to the controller.
 - [Pontaj API Fork](https://github.com/xynnpg/Pontaj-API-Fork) is a FastAPI backend for taking student attendance with short-lived QR codes.
