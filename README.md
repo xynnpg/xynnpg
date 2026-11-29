@@ -1,22 +1,32 @@
 # Hi, I'm Darius
 
-I'm a high school student in Arad, Romania. I started [BreakCount](https://github.com/xynnpg/BreakCount) because I wanted to know how many days were left until school break. I kept adding things I needed, like a timetable and exam reminders. It's [on Google Play](https://play.google.com/store/apps/details?id=com.breakcount.app) now, with school calendars for 34 countries.
-
-I took first place in the AI category at the 2025 NextLab national finals with a JetBot.
-
-## Other projects
-
-- [GT6PP](https://github.com/xynnpg/GT6PP) is an experimental PC port of Gran Turismo 6. It recompiles the PS3 game code for Windows x64 and uses Direct3D 12 for graphics.
-- [AradLens](https://github.com/xynnpg/AradLens-Backend) is the admin panel for adding places, putting together walking tours, and editing stops on a map.
-- [bluetooth-bridge](https://github.com/xynnpg/bluetooth-bridge) lets me play games on Windows with an Xbox controller paired to my Linux box. It even sends rumble back to the controller.
-- [Pontaj API Fork](https://github.com/xynnpg/Pontaj-API-Fork) is a FastAPI backend for taking student attendance with short-lived QR codes.
-- [ServerAppPontaj](https://github.com/xynnpg/ServerAppPontaj) is the Flutter web dashboard for managing users and attendance records in Pontaj.
-- [DisStore](https://github.com/xynnpg/DisStore) encrypts files on your computer and stores them on a Discord server. It has a command-line tool and a Qt desktop app.
-- [CheapMaps](https://github.com/xynnpg/CheapMaps) is a PyQt and Leaflet desktop app for planning drives with multiple stops.
-- [DiscordAI](https://github.com/xynnpg/DiscordAI) is a Discord bot that uses OpenRouter. Each user can pick a model and keep their own conversation history.
-- [SchoolYear](https://github.com/xynnpg/SchoolYear) publishes school holiday calendars for eleven countries as JSON.
-- [JustLearnIt](https://github.com/xynnpg/JustLearnIt) is a Flask app for learning history, with quizzes, XP, and tools for making lessons. (Archived)
-- [SpotifyDownloader](https://github.com/xynnpg/SpotifyDownloader) is a desktop tool for browsing Spotify playlists and saving tracks with yt-dlp and FFmpeg. (Archived)
-- [doanadarius](https://github.com/xynnpg/doanadarius) is the source for my personal site and CV.
+I'm a high school student in Arad, Romania. I build apps in Flutter, write backends, and run a Linux server at home. At the 2025 NextLab national finals, I won the AI category with a JetBot running on a Jetson Nano.
 
 [doanadarius.page](https://doanadarius.page) · [LinkedIn](https://www.linkedin.com/in/darius-eduard-doana-8685b038b/) · [Email](mailto:doanadarius543@gmail.com)
+
+## Projects
+
+### School
+
+- **[BreakCount](https://github.com/xynnpg/BreakCount)** started because I kept wondering how many days were left until break. Now I can scan my timetable from a photo, get exam reminders, and see the countdown on my home screen. The [Android app](https://play.google.com/store/apps/details?id=com.breakcount.app) includes school calendars for 34 countries.
+- **[Pontaj API Fork](https://github.com/xynnpg/Pontaj-API-Fork)** handles the attendance side of Pontaj. It's a FastAPI service that records student check-ins using QR codes that expire after 30 seconds.
+- **[ServerAppPontaj](https://github.com/xynnpg/ServerAppPontaj)** is the Flutter web dashboard for Pontaj. Admins can manage accounts and look up attendance records there.
+- **[SchoolYear](https://github.com/xynnpg/SchoolYear)** collects school holiday dates for 11 countries, with one JSON file per country.
+
+### Maps and web
+
+- **[AradLens Admin](https://github.com/xynnpg/AradLens-Backend)** is where editors put together walking tours. They can pin places on a map, drag the stops into order, and preview the route.
+- **[CheapMaps](https://github.com/xynnpg/CheapMaps)** is a desktop route planner built with PyQt and Leaflet. It uses OpenStreetMap data and lets you rearrange stops before calculating the route.
+- **[doanadarius](https://github.com/xynnpg/doanadarius)** is the source for my personal site, where I keep my CV and write a bit more about my projects.
+
+### Tools and experiments
+
+- **[GT6PP](https://github.com/xynnpg/GT6PP)** is an experimental Windows x64 port of Gran Turismo 6. I use `ps3recomp` to recompile the PS3 game code and Direct3D 12 for graphics.
+- **[bluetooth-bridge](https://github.com/xynnpg/bluetooth-bridge)** lets me use the Xbox controller paired to my Linux box on a Windows PC over Wi-Fi. It shows up as an Xbox 360 controller, and rumble makes it back to the actual pad.
+- **[DisStore](https://github.com/xynnpg/DisStore)** is an experiment in storing files on Discord. You can use the terminal or the Qt desktop app, and files are encrypted on your computer before upload.
+- **[DiscordAI](https://github.com/xynnpg/DiscordAI)** answers `/ask` in Discord using OpenRouter. Each person can choose their own model and keep a separate chat history.
+
+### Archived
+
+- **[JustLearnIt](https://github.com/xynnpg/JustLearnIt)** was a Flask site for learning history. Students could work through lessons and quizzes for XP, and teachers could make new lessons in the editor.
+- **[SpotifyDownloader](https://github.com/xynnpg/SpotifyDownloader)** was a desktop app for opening a Spotify playlist and picking tracks to save. It used yt-dlp to fetch audio and FFmpeg to convert it.
