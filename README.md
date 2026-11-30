@@ -21,7 +21,6 @@ I'm a high school student in Arad, Romania. I build apps in Flutter, write backe
 
 ### Tools and experiments
 
-- **[GT6PP](https://github.com/xynnpg/GT6PP)** is an experimental Windows x64 port of Gran Turismo 6. I use `ps3recomp` to recompile the PS3 game code and Direct3D 12 for graphics.
 - **[bluetooth-bridge](https://github.com/xynnpg/bluetooth-bridge)** lets me use the Xbox controller paired to my Linux box on a Windows PC over Wi-Fi. It shows up as an Xbox 360 controller, and rumble makes it back to the actual pad.
 - **[DisStore](https://github.com/xynnpg/DisStore)** is an experiment in storing files on Discord. You can use the terminal or the Qt desktop app, and files are encrypted on your computer before upload.
 - **[DiscordAI](https://github.com/xynnpg/DiscordAI)** answers `/ask` in Discord using OpenRouter. Each person can choose their own model and keep a separate chat history.
@@ -30,3 +29,4 @@ I'm a high school student in Arad, Romania. I build apps in Flutter, write backe
 
 - **[JustLearnIt](https://github.com/xynnpg/JustLearnIt)** was a Flask site for learning history. Students could work through lessons and quizzes for XP, and teachers could make new lessons in the editor.
 - **[SpotifyDownloader](https://github.com/xynnpg/SpotifyDownloader)** was a desktop app for opening a Spotify playlist and picking tracks to save. It used yt-dlp to fetch audio and FFmpeg to convert it.
+- **[GT6PP](https://github.com/xynnpg/GT6PP)** is an experimental Windows x64 port of Gran Turismo 6. I use `ps3recomp` to recompile the PS3 game code and Direct3D 12 for graphics.
